@@ -1,4 +1,4 @@
-![Banner](https://github.com/Mdnayem097/Mdnayem097/blob/main/mdnayem097baner.png)
+![Banner](https://github.com/Mdnayem097/Mdnayem097/blob/main/banner-light.png)
 
 # 👋 Hi, I'm Md Nayem
 
